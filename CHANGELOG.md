@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. The format is based on [Keep a Changelog](https://keepachangelog.com/), and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [2.2.2] - 2026-12-31
+
+### Fixed
+
+- Fixed the `userName` field in `correlateOnly/fieldMapping.json`: it used the ID of a system in another HelloID environment. It now uses `Accounts.EntraID.userPrincipalName`, the same as the full field mapping and the README
+
 ## [2.2.1] - 2026-09-30
 
 ### Added

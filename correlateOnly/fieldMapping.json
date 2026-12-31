@@ -27,7 +27,7 @@
             "Create"
           ],
           "MappingMode": "Complex",
-          "Value": "\"function getUserName() {\\r\\n    let userName = Person.Accounts._50638ab2329b449cb533dcb70e7b5dc9.userPrincipalName;\\r\\n\\r\\n    return userName;\\r\\n}\\r\\n\\r\\ngetUserName();\"",
+          "Value": "\"function getUserName() {\\r\\n    let userName = Person.Accounts.EntraID.userPrincipalName;\\r\\n\\r\\n    return userName;\\r\\n}\\r\\n\\r\\ngetUserName();\"",
           "UsedInNotifications": false,
           "StoreInAccountData": true
         }
